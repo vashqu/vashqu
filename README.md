@@ -1,6 +1,6 @@
 <h1 align="center">Hi there curious, I'm Vasilis</h1>
 
-<h3 align="center">Physicist & research assistant in Machine Learning for Medicine</h3>
+<h3 align="center">Physicist & research assistant in Machine Learning for Medicine @NKUA</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vasilis-chatzitolios-5b1377225/">LinkedIn</a> ·
